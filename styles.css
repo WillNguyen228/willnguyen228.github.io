@@ -105,7 +105,9 @@ ul.plain li { margin-bottom: 6px; }
     margin-top: 6px;
 }
 
-.gallery figcaption span { display: block; color: var(--muted); }
+.gallery figcaption strong,
+.gallery figcaption span { display: block; }
+.gallery figcaption span { color: var(--muted); }
 
 h3.group { margin: 28px 0 12px; }
 
@@ -129,3 +131,8 @@ footer {
     h1 { font-size: 26px; }
     nav a { margin-left: 12px; }
 }
+
+.subnav { font-size: 16px; margin: 0 0 8px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.subnav a { margin-right: 18px; color: var(--muted); text-decoration: none; }
+.subnav a:hover, .subnav a[aria-current="page"] { color: var(--text); text-decoration: underline; }
+.video-tile { display: flex; align-items: center; justify-content: center; height: 220px; background: #111; color: #fff; font-size: 40px; text-decoration: none; }
