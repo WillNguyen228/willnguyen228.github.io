@@ -138,3 +138,7 @@ footer {
 .video-tile { display: flex; align-items: center; justify-content: center; height: 220px; background: #111; color: #fff; font-size: 40px; text-decoration: none; }
 .headshot { float: right; width: 200px; height: 200px; margin: 0 0 16px 24px; }
 @media (max-width: 600px) { .headshot { float: none; display: block; width: 160px; height: 160px; margin: 0 0 16px; } }
+.icons { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 12px; margin-bottom: 12px; }
+.icons figure { margin: 0; }
+.icons img { display: block; width: 100%; height: auto; background: #000; }
+.icons figcaption { font-size: 13px; color: var(--muted); margin-top: 4px; }
