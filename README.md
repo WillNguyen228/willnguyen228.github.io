@@ -1,26 +1,19 @@
 # Will Nguyen's website
 
-A static portfolio for research, studio art, prizes, and contact information. Open `index.html` in a browser to preview it, or run `python -m http.server` in this directory and visit `http://localhost:8000`.
+A simple static site. Open `index.html` in a browser to preview it, or run `python -m http.server` here and visit `http://localhost:8000`.
 
-- `index.html`: introduction, research interests, CV link, and contact information
-- `research.html`: research experience, publications, and conference presentations
-- `art.html`: artwork organized by year
-- `prizes.html`: awards, grants, and honors
+- `index.html`: short intro, links, and contact
+- `cs.html`: research, publications, talks, awards, teaching
+- `art.html`: painting, drawing, 3D rendering, animation, UI/UX
 - `styles.css`: shared styling
+- `assets/art/`: web-sized artwork (`thumb/` for the grid, `full/` opens on click)
 
 ## Adding artwork
 
-The gallery currently has placeholders because no artwork images were provided. Add image files to the repository (for example, in `assets/art/2026/`), then replace the corresponding `.gallery-empty` element in `art.html` with one or more figures inside that year's `.gallery-grid`:
+Resize the image (about 1600px on the long side for `full/`, 640px for `thumb/`), put both copies in `assets/art/<category>/`, and add a figure to the right gallery in `art.html`:
 
 ```html
-<figure class="artwork">
-    <img src="assets/art/2026/example.jpg" alt="Describe the artwork" loading="lazy">
-    <figcaption><strong>Artwork title</strong><span>Medium · 2026</span></figcaption>
-</figure>
+<figure><a href="assets/art/painting-advanced/full/15.jpg"><img src="assets/art/painting-advanced/thumb/15.jpg" alt="Title" loading="lazy"></a><figcaption><strong>Title</strong><span>Size, medium</span></figcaption></figure>
 ```
 
-Use descriptive alternative text and update the title, medium, year, and image path for each piece.
-
-## Publishing the CV
-
-The CV links point to `Will Nguyen’s CV for.pdf` in the repository root. Include that PDF when publishing the site; it is currently untracked. Review its contact information before making it public, and only add the personal statement or SOP to the published repository if you intend to share them.
+The raw `art portfolio/` folder (original files, .blend projects, large videos) is in `.gitignore` and is not published. GitHub rejects files over 100 MB, so upload long animations to YouTube or Vimeo and embed them instead.
